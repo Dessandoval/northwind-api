@@ -7,15 +7,15 @@ meta:
   modified: 1797022783395
   description: ""
 collection:
-  - url: http://localhost:8080/api/products
-    name: All Products
+  - url: http://localhost:8080/api/suppliers
+    name: All Suppliers
     meta:
       id: req_5946e62cd2eb43ac8ebec17ead289ead
       created: 1797022970311
-      modified: 1797275309101
+      modified: 1797280030717
       isPrivate: false
       description: ""
-      sortKey: -1797022970311
+      sortKey: -1797016234905.5
     method: GET
     settings:
       renderRequestBody: true
@@ -49,15 +49,69 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: http://localhost:8080/api/products/2
+  - url: http://localhost:8080/api/products/99
     name: One Product
     meta:
       id: req_2f3d3b3fe56e49eb8a39b9cc30d713b4
       created: 1797275239676
-      modified: 1797275256458
+      modified: 1797277543493
       isPrivate: false
       description: ""
       sortKey: -1797019602658.25
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: All Products
+    meta:
+      id: req_bea31a46e64240c8a67ec1757007e628
+      created: 1797279520964
+      modified: 1797279520964
+      isPrivate: false
+      description: ""
+      sortKey: -1797021286484.625
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/2
+    name: One Supplier
+    meta:
+      id: req_94695f7e0c7145a5a5d726ef22e4ef37
+      created: 1797279605380
+      modified: 1797280041365
+      isPrivate: false
+      description: ""
+      sortKey: -1797016235005.5
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/suppliers/999
+    name: 404 Supplier
+    meta:
+      id: req_bfb821a41fc445a197873acb532187a2
+      created: 1797279654087
+      modified: 1797280039144
+      isPrivate: false
+      description: ""
+      sortKey: -1797016235005.5
     method: GET
     settings:
       renderRequestBody: true
