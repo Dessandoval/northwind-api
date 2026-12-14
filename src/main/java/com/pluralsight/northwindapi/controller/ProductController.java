@@ -34,6 +34,11 @@ public class ProductController {
         return ResponseEntity.notFound().build();
     }
 
+    @GetMapping("/count")
+    public long countProducts() {
+        return productRepository.count();
+    }
+
 //    @PostMapping
 //    public Product addProduct(@RequestBody Product product) {
 ////        product.setProductId(products.size() + 1);
