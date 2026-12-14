@@ -1,0 +1,76 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Northwind API
+meta:
+  id: wrk_47f1dc90f6f04af6a89636b819846b32
+  created: 1797022783395
+  modified: 1797022783395
+  description: ""
+collection:
+  - url: http://localhost:8080/api/products
+    name: All Products
+    meta:
+      id: req_5946e62cd2eb43ac8ebec17ead289ead
+      created: 1797022970311
+      modified: 1797275309101
+      isPrivate: false
+      description: ""
+      sortKey: -1797022970311
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Post Products
+    meta:
+      id: req_e2088cfe56ff43ea9d6cf16ec5218099
+      created: 1797023607528
+      modified: 1797274255364
+      isPrivate: false
+      description: ""
+      sortKey: -1797016235005.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: '{ "productName": "Mishi Kobe Niku", "unitPrice": 97.00 }'
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/2
+    name: One Product
+    meta:
+      id: req_2f3d3b3fe56e49eb8a39b9cc30d713b4
+      created: 1797275239676
+      modified: 1797275256458
+      isPrivate: false
+      description: ""
+      sortKey: -1797019602658.25
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+environments:
+  name: Base Environment
+  meta:
+    id: env_d3cad40d2949f75c63ea95d6b9348253f7510db9
+    created: 1797022783400
+    modified: 1797022783400
+    isPrivate: false
