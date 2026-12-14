@@ -72,7 +72,7 @@ collection:
     meta:
       id: req_bea31a46e64240c8a67ec1757007e628
       created: 1797279520964
-      modified: 1797279520964
+      modified: 1797281139360
       isPrivate: false
       description: ""
       sortKey: -1797021286484.625
@@ -112,6 +112,24 @@ collection:
       isPrivate: false
       description: ""
       sortKey: -1797016235005.5
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/count
+    name: Count Products
+    meta:
+      id: req_690917297dd64af081e6a41ea670c7db
+      created: 1797281147740
+      modified: 1797281151323
+      isPrivate: false
+      description: ""
+      sortKey: -1797020444571.4375
     method: GET
     settings:
       renderRequestBody: true
