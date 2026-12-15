@@ -1,7 +1,7 @@
 package com.pluralsight.northwindapi.controller;
 
 import com.pluralsight.northwindapi.model.Product;
-import com.pluralsight.northwindapi.repository.ProductRepository;
+import com.pluralsight.northwindapi.service.ProductService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -12,21 +12,20 @@ import java.util.Optional;
 @RequestMapping("/api/products")
 public class ProductController {
 
-    private final ProductRepository productRepository;
+    private final ProductService productService;
 
-
-    public ProductController(ProductRepository productRepository) {
-        this.productRepository = productRepository;
+    public ProductController(ProductService productService) {
+        this.productService = productService;
     }
 
     @GetMapping
     public List<Product> getAllProducts() {
-        return productRepository.findAll();
+        return productService.getAllProducts();
     }
 
     @GetMapping("/{id}")
     public ResponseEntity<Product> getProductById(@PathVariable int id) {
-        Optional<Product> product = productRepository.findById(id);
+        Optional<Product> product = productService.getProductById(id);
 
         if (product.isPresent()) {
             return ResponseEntity.ok(product.get());
@@ -35,8 +34,9 @@ public class ProductController {
     }
 
     @GetMapping("/count")
-    public long countProducts() {
-        return productRepository.count();
+    public ResponseEntity<Long> countProducts() {
+        long count = productService.count();
+        return ResponseEntity.ok(count);
     }
 
 //    @PostMapping
