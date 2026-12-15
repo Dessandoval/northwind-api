@@ -27,4 +27,21 @@ public class ProductService {
     public long count() {
         return productRepository.count();
     }
+
+    public Product addProduct(Product product) {
+        return productRepository.save(product);
+    }
+
+    public boolean productExists(int id) {
+        return productRepository.existsById(id);
+    }
+
+    public Product updateproduct(int id, Product product) {
+        product.setProductId(id);
+        return productRepository.save(product);
+    }
+
+    public void deleteProduct(int id) {
+        productRepository.deleteById(id);
+    }
 }
