@@ -63,4 +63,14 @@ public class ProductController {
         Product updatedProduct = productService.updateproduct(id, product);
         return ResponseEntity.ok(updatedProduct);
     }
+
+    @GetMapping("/search")
+    public List<Product> searchProducts(@RequestParam String name) {
+        return productService.searchByName(name);
+    }
+
+    @GetMapping("/category/{categoryId}")
+    public List<Product> searchByCategory(@PathVariable int categoryId) {
+        return productService.getProductsByCategory(categoryId);
+    }
 }

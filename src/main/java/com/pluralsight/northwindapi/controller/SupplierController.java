@@ -61,4 +61,9 @@ public class SupplierController {
         Supplier updatedSupplier = supplierService.updateSupplier(id, supplier);
         return ResponseEntity.ok(updatedSupplier);
     }
+
+    @GetMapping("/search")
+    public List<Supplier> searchSupplier(@RequestParam String name) {
+        return supplierService.searchByName(name);
+    }
 }
