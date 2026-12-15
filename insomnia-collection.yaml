@@ -12,10 +12,10 @@ collection:
     meta:
       id: req_5946e62cd2eb43ac8ebec17ead289ead
       created: 1797022970311
-      modified: 1797280030717
+      modified: 1797356868620
       isPrivate: false
       description: ""
-      sortKey: -1797016234905.5
+      sortKey: -1797016234980.5
     method: GET
     settings:
       renderRequestBody: true
@@ -131,6 +131,216 @@ collection:
       description: ""
       sortKey: -1797020444571.4375
     method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products
+    name: Post Products
+    meta:
+      id: req_e8d613876f204aa5b98a120b20d4bfe0
+      created: 1797356862533
+      modified: 1797356902130
+      isPrivate: false
+      description: ""
+      sortKey: -1797016234955.5
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Tea",
+          "categoryId": 1,
+          "unitPrice": 18.50,
+          "unitsInStock": 20
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/81
+    name: Get Product
+    meta:
+      id: req_fe8de830807541fca1509b51e6a8e75a
+      created: 1797356943772
+      modified: 1797357007601
+      isPrivate: false
+      description: ""
+      sortKey: -1797012867327.75
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Tea",
+          "categoryId": 1,
+          "unitPrice": 18.50,
+          "unitsInStock": 20
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/81
+    name: Put Product
+    meta:
+      id: req_9aa4ba9a83b64b56b7e597d78463ae29
+      created: 1797357177059
+      modified: 1797357341524
+      isPrivate: false
+      description: ""
+      sortKey: -1797012867227.75
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Green Tea",
+          "categoryId": 1,
+          "unitPrice": 21.00,
+          "unitsInStock": 20
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/999
+    name: Put Product
+    meta:
+      id: req_afec58bfab1e4d74a2c1895c1efa9a25
+      created: 1797357398398
+      modified: 1797357500404
+      isPrivate: false
+      description: ""
+      sortKey: -1797012867127.75
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Coffee",
+          "categoryId": 1,
+          "unitPrice": 18.52,
+          "unitsInStock": 10
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/81
+    name: Delete Product
+    meta:
+      id: req_7bbf31c41ee54607b0c38791853ca997
+      created: 1797357550819
+      modified: 1797357561240
+      isPrivate: false
+      description: ""
+      sortKey: -1797011183413.875
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Coffee",
+          "categoryId": 1,
+          "unitPrice": 18.52,
+          "unitsInStock": 10
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/81
+    name: After Delete Get Product
+    meta:
+      id: req_d90c6703d5ff4173a3abbb20fb767339
+      created: 1797357675046
+      modified: 1797357678182
+      isPrivate: false
+      description: ""
+      sortKey: -1797011183313.875
+    method: GET
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Tea",
+          "categoryId": 1,
+          "unitPrice": 18.50,
+          "unitsInStock": 20
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/products/999
+    name: Delete Product
+    meta:
+      id: req_ada418c68a1649a78ed57ca4395d3865
+      created: 1797357728466
+      modified: 1797357736017
+      isPrivate: false
+      description: ""
+      sortKey: -1797010341506.9375
+    method: DELETE
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "productName": "Test Tea",
+          "categoryId": 1,
+          "unitPrice": 18.50,
+          "unitsInStock": 20
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
     settings:
       renderRequestBody: true
       encodeUrl: true
