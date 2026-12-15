@@ -1,11 +1,8 @@
 package com.pluralsight.northwindapi.service;
 
-import com.pluralsight.northwindapi.model.Product;
 import com.pluralsight.northwindapi.model.Supplier;
 import com.pluralsight.northwindapi.repository.SupplierRepository;
-import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.PathVariable;
 
 import java.util.List;
 import java.util.Optional;
