@@ -7,348 +7,372 @@ meta:
   modified: 1797022783395
   description: ""
 collection:
-  - url: http://localhost:8080/api/suppliers
-    name: All Suppliers
+  - name: Products
     meta:
-      id: req_5946e62cd2eb43ac8ebec17ead289ead
-      created: 1797022970311
-      modified: 1797356868620
-      isPrivate: false
+      id: fld_da562cce47fc45a0946340fdca1be641
+      created: 1797363441368
+      modified: 1797363525373
+      sortKey: -1797363488613
       description: ""
-      sortKey: -1797016234980.5
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products
-    name: Post Products
+    children:
+      - url: http://localhost:8080/api/products
+        name: Post Products
+        meta:
+          id: req_e2088cfe56ff43ea9d6cf16ec5218099
+          created: 1797023607528
+          modified: 1797363449928
+          isPrivate: false
+          description: ""
+          sortKey: -1797363443422
+        method: POST
+        body:
+          mimeType: application/json
+          text: '{ "productName": "Mishi Kobe Niku", "unitPrice": 97.00 }'
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/99
+        name: One Product
+        meta:
+          id: req_2f3d3b3fe56e49eb8a39b9cc30d713b4
+          created: 1797275239676
+          modified: 1797363447693
+          isPrivate: false
+          description: ""
+          sortKey: -1797363443522
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products
+        name: All Products
+        meta:
+          id: req_bea31a46e64240c8a67ec1757007e628
+          created: 1797279520964
+          modified: 1797363443701
+          isPrivate: false
+          description: ""
+          sortKey: -1797363443622
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/count
+        name: Count Products
+        meta:
+          id: req_690917297dd64af081e6a41ea670c7db
+          created: 1797281147740
+          modified: 1797363445234
+          isPrivate: false
+          description: ""
+          sortKey: -1797363443722
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Supplier
     meta:
-      id: req_e2088cfe56ff43ea9d6cf16ec5218099
-      created: 1797023607528
-      modified: 1797274255364
-      isPrivate: false
+      id: fld_9c7e87c8498e4c46b034a6d0798ef69c
+      created: 1797363463642
+      modified: 1797363527755
+      sortKey: -1797363488563
       description: ""
-      sortKey: -1797016235005.5
-    method: POST
-    body:
-      mimeType: application/json
-      text: '{ "productName": "Mishi Kobe Niku", "unitPrice": 97.00 }'
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/99
-    name: One Product
+    children:
+      - url: http://localhost:8080/api/suppliers
+        name: All Suppliers
+        meta:
+          id: req_5946e62cd2eb43ac8ebec17ead289ead
+          created: 1797022970311
+          modified: 1797363474306
+          isPrivate: false
+          description: ""
+          sortKey: -1797363470897
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/suppliers/2
+        name: One Supplier
+        meta:
+          id: req_94695f7e0c7145a5a5d726ef22e4ef37
+          created: 1797279605380
+          modified: 1797363472673
+          isPrivate: false
+          description: ""
+          sortKey: -1797363470997
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/suppliers/999
+        name: 404 Supplier
+        meta:
+          id: req_bfb821a41fc445a197873acb532187a2
+          created: 1797279654087
+          modified: 1797363471166
+          isPrivate: false
+          description: ""
+          sortKey: -1797363471097
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: CRUD
     meta:
-      id: req_2f3d3b3fe56e49eb8a39b9cc30d713b4
-      created: 1797275239676
-      modified: 1797277543493
-      isPrivate: false
+      id: fld_66ba767f5b384576b0296ff8e914a18a
+      created: 1797363488513
+      modified: 1797363488513
+      sortKey: -1797363488513
       description: ""
-      sortKey: -1797019602658.25
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products
-    name: All Products
-    meta:
-      id: req_bea31a46e64240c8a67ec1757007e628
-      created: 1797279520964
-      modified: 1797281139360
-      isPrivate: false
-      description: ""
-      sortKey: -1797021286484.625
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/suppliers/2
-    name: One Supplier
-    meta:
-      id: req_94695f7e0c7145a5a5d726ef22e4ef37
-      created: 1797279605380
-      modified: 1797280041365
-      isPrivate: false
-      description: ""
-      sortKey: -1797016235005.5
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/suppliers/999
-    name: 404 Supplier
-    meta:
-      id: req_bfb821a41fc445a197873acb532187a2
-      created: 1797279654087
-      modified: 1797280039144
-      isPrivate: false
-      description: ""
-      sortKey: -1797016235005.5
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/count
-    name: Count Products
-    meta:
-      id: req_690917297dd64af081e6a41ea670c7db
-      created: 1797281147740
-      modified: 1797281151323
-      isPrivate: false
-      description: ""
-      sortKey: -1797020444571.4375
-    method: GET
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products
-    name: Post Products
-    meta:
-      id: req_e8d613876f204aa5b98a120b20d4bfe0
-      created: 1797356862533
-      modified: 1797356902130
-      isPrivate: false
-      description: ""
-      sortKey: -1797016234955.5
-    method: POST
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "productName": "Test Tea",
-          "categoryId": 1,
-          "unitPrice": 18.50,
-          "unitsInStock": 20
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/81
-    name: Get Product
-    meta:
-      id: req_fe8de830807541fca1509b51e6a8e75a
-      created: 1797356943772
-      modified: 1797357007601
-      isPrivate: false
-      description: ""
-      sortKey: -1797012867327.75
-    method: GET
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "productName": "Test Tea",
-          "categoryId": 1,
-          "unitPrice": 18.50,
-          "unitsInStock": 20
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/81
-    name: Put Product
-    meta:
-      id: req_9aa4ba9a83b64b56b7e597d78463ae29
-      created: 1797357177059
-      modified: 1797357341524
-      isPrivate: false
-      description: ""
-      sortKey: -1797012867227.75
-    method: PUT
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "productName": "Test Green Tea",
-          "categoryId": 1,
-          "unitPrice": 21.00,
-          "unitsInStock": 20
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/999
-    name: Put Product
-    meta:
-      id: req_afec58bfab1e4d74a2c1895c1efa9a25
-      created: 1797357398398
-      modified: 1797357500404
-      isPrivate: false
-      description: ""
-      sortKey: -1797012867127.75
-    method: PUT
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "productName": "Test Coffee",
-          "categoryId": 1,
-          "unitPrice": 18.52,
-          "unitsInStock": 10
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/81
-    name: Delete Product
-    meta:
-      id: req_7bbf31c41ee54607b0c38791853ca997
-      created: 1797357550819
-      modified: 1797357561240
-      isPrivate: false
-      description: ""
-      sortKey: -1797011183413.875
-    method: DELETE
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "productName": "Test Coffee",
-          "categoryId": 1,
-          "unitPrice": 18.52,
-          "unitsInStock": 10
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/81
-    name: After Delete Get Product
-    meta:
-      id: req_d90c6703d5ff4173a3abbb20fb767339
-      created: 1797357675046
-      modified: 1797357678182
-      isPrivate: false
-      description: ""
-      sortKey: -1797011183313.875
-    method: GET
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "productName": "Test Tea",
-          "categoryId": 1,
-          "unitPrice": 18.50,
-          "unitsInStock": 20
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
-  - url: http://localhost:8080/api/products/999
-    name: Delete Product
-    meta:
-      id: req_ada418c68a1649a78ed57ca4395d3865
-      created: 1797357728466
-      modified: 1797357736017
-      isPrivate: false
-      description: ""
-      sortKey: -1797010341506.9375
-    method: DELETE
-    body:
-      mimeType: application/json
-      text: |-
-        {
-          "productName": "Test Tea",
-          "categoryId": 1,
-          "unitPrice": 18.50,
-          "unitsInStock": 20
-        }
-    headers:
-      - name: Content-Type
-        value: application/json
-    settings:
-      renderRequestBody: true
-      encodeUrl: true
-      followRedirects: global
-      cookies:
-        send: true
-        store: true
-      rebuildPath: true
+    children:
+      - url: http://localhost:8080/api/products
+        name: Post Products
+        meta:
+          id: req_e8d613876f204aa5b98a120b20d4bfe0
+          created: 1797356862533
+          modified: 1797363514040
+          isPrivate: false
+          description: ""
+          sortKey: -1797363504579
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 18.50,
+              "unitsInStock": 20
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/81
+        name: Get Product
+        meta:
+          id: req_fe8de830807541fca1509b51e6a8e75a
+          created: 1797356943772
+          modified: 1797363511623
+          isPrivate: false
+          description: ""
+          sortKey: -1797363504479
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 18.50,
+              "unitsInStock": 20
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/81
+        name: Put Product
+        meta:
+          id: req_9aa4ba9a83b64b56b7e597d78463ae29
+          created: 1797357177059
+          modified: 1797363510101
+          isPrivate: false
+          description: ""
+          sortKey: -1797363504379
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Green Tea",
+              "categoryId": 1,
+              "unitPrice": 21.00,
+              "unitsInStock": 20
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/999
+        name: Put Product
+        meta:
+          id: req_afec58bfab1e4d74a2c1895c1efa9a25
+          created: 1797357398398
+          modified: 1797363508599
+          isPrivate: false
+          description: ""
+          sortKey: -1797363504279
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Coffee",
+              "categoryId": 1,
+              "unitPrice": 18.52,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/81
+        name: Delete Product
+        meta:
+          id: req_7bbf31c41ee54607b0c38791853ca997
+          created: 1797357550819
+          modified: 1797363507046
+          isPrivate: false
+          description: ""
+          sortKey: -1797363504179
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Coffee",
+              "categoryId": 1,
+              "unitPrice": 18.52,
+              "unitsInStock": 10
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/81
+        name: After Delete Get Product
+        meta:
+          id: req_d90c6703d5ff4173a3abbb20fb767339
+          created: 1797357675046
+          modified: 1797363505377
+          isPrivate: false
+          description: ""
+          sortKey: -1797363504079
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 18.50,
+              "unitsInStock": 20
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/api/products/999
+        name: Delete Product
+        meta:
+          id: req_ada418c68a1649a78ed57ca4395d3865
+          created: 1797357728466
+          modified: 1797363504041
+          isPrivate: false
+          description: ""
+          sortKey: -1797363503979
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: |-
+            {
+              "productName": "Test Tea",
+              "categoryId": 1,
+              "unitPrice": 18.50,
+              "unitsInStock": 20
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
 environments:
   name: Base Environment
   meta:
