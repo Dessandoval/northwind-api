@@ -2,7 +2,6 @@ package com.pluralsight.northwindapi.controller;
 
 
 import com.pluralsight.northwindapi.model.Order;
-import com.pluralsight.northwindapi.model.Product;
 import com.pluralsight.northwindapi.service.OrderService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
