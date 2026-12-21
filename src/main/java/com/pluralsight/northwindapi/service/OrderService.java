@@ -48,6 +48,4 @@ public class OrderService {
         return orderRepository.findByEmployeeId(employeeId);
     }
 
-    public List<Order> getCustomerId(String customerId) {
-    }
 }
