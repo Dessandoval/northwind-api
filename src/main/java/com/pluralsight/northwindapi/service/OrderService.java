@@ -1,7 +1,6 @@
 package com.pluralsight.northwindapi.service;
 
 import com.pluralsight.northwindapi.model.Order;
-import com.pluralsight.northwindapi.model.Product;
 import com.pluralsight.northwindapi.repository.OrderRepository;
 import org.springframework.stereotype.Service;
 
@@ -47,5 +46,8 @@ public class OrderService {
 
     public List<Order> searchByEmployee(int employeeId) {
         return orderRepository.findByEmployeeId(employeeId);
+    }
+
+    public List<Order> getCustomerId(String customerId) {
     }
 }
