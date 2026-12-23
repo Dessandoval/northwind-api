@@ -3,6 +3,8 @@ package com.pluralsight.northwindapi.controller;
 
 import com.pluralsight.northwindapi.model.Order;
 import com.pluralsight.northwindapi.model.OrderDetail;
+import com.pluralsight.northwindapi.model.OrderRequest;
+import com.pluralsight.northwindapi.model.Product;
 import com.pluralsight.northwindapi.service.OrderService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -59,6 +61,11 @@ public class OrderController {
     @PostMapping
     public ResponseEntity<Order> addOrder(@RequestBody Order order) {
         Order savedOrder = orderService.addOrder(order);
+        return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
+    }
+    @GetMapping("/with-details")
+    public ResponseEntity<Order> addOrderWithDetails(@RequestBody OrderRequest orderRequest) {
+        Order savedOrder = orderService.addOrderWithDetails(orderRequest);
         return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
     }
 
