@@ -63,7 +63,7 @@ public class OrderController {
         Order savedOrder = orderService.addOrder(order);
         return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
     }
-    @GetMapping("/with-details")
+    @PostMapping("/with-details")
     public ResponseEntity<Order> addOrderWithDetails(@RequestBody OrderRequest orderRequest) {
         Order savedOrder = orderService.addOrderWithDetails(orderRequest);
         return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
