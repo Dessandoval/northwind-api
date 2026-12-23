@@ -1,6 +1,7 @@
 package com.pluralsight.northwindapi.controller;
 
 
+import com.pluralsight.northwindapi.exception.InvalidOrderException;
 import com.pluralsight.northwindapi.model.Order;
 import com.pluralsight.northwindapi.model.OrderDetail;
 import com.pluralsight.northwindapi.model.OrderRequest;
@@ -65,8 +66,12 @@ public class OrderController {
     }
     @PostMapping("/with-details")
     public ResponseEntity<Order> addOrderWithDetails(@RequestBody OrderRequest orderRequest) {
-        Order savedOrder = orderService.addOrderWithDetails(orderRequest);
-        return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
+        try {
+            Order savedOrder = orderService.addOrderWithDetails(orderRequest);
+            return ResponseEntity.status(HttpStatus.CREATED).body(savedOrder);
+        } catch (InvalidOrderException e) {
+            return ResponseEntity.badRequest().build();
+        }
     }
 
     @DeleteMapping("/{id}")
